@@ -29,7 +29,7 @@
 * Ensuring that we discuss the most realistic use cases for each of our pages
 * Using Scrumban properly through the use of Kanban board
 * Making each card have more specific tasks 
-* Ensuring that our data is always accurate with declarative solutions
+* Ensuring that our data is always accurate with declarative Salesforce solutions
 
 # Future Iterations of Sky High
 * A class scheduling page, which would include an overview of all classes and their scheduled meeting times
