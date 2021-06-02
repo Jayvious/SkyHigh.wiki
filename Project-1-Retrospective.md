@@ -31,7 +31,7 @@
 * Making each card have more specific tasks 
 * Ensuring that our data is always accurate with declarative solutions
 
-# Future iterations of Sky High
+# Future Iterations of Sky High
 * A class scheduling page, which would include an overview of all classes and their scheduled meeting times
 * More detailed security for our Visualforce page
 * Create a Experience Cloud Site for Parents and Students
